@@ -1,0 +1,11 @@
+#BlueJ class context
+#Fri Jul 10 11:19:32 CST 2026
+comment0.target=JuegoPanel
+comment1.target=JuegoPanel()
+comment2.params=e
+comment2.target=void keyPressed(java.awt.event.KeyEvent)
+comment3.target=void run()
+comment4.params=g
+comment4.target=void paintComponent(java.awt.Graphics)
+comment5.target=void reiniciarJuego()
+numComments=6
